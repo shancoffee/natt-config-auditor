@@ -1,0 +1,7 @@
+{
+  "hostname": "cat9300",
+  "ip/domain/name-container/name-no-vrf": "lab.devnetsandbox.local",
+  "service/password-encryption": null,
+  "service/timestamps/debug-config/datetime/msec": null,
+  "service/timestamps/log-config/datetime/msec": null
+}
